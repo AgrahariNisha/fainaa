@@ -1,0 +1,128 @@
+.grape-schedule {
+  margin-top: clamp(2.5rem, 5vw, 3.5rem);
+  padding-top: 2rem;
+  border-top: 1px solid rgba(84, 30, 97, 0.12);
+}
+
+.grape-schedule__title {
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+  font-weight: 700;
+  color: var(--faina-purple-deep);
+  margin-bottom: 0.5rem;
+}
+
+.grape-schedule__subtitle {
+  color: var(--faina-gray);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.grape-schedule__block {
+  margin-bottom: 1.25rem;
+  border-radius: 0.65rem;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  box-shadow: 0 8px 28px rgba(84, 30, 97, 0.08);
+}
+
+.grape-schedule__scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.grape-schedule__table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+  font-size: 0.78rem;
+  background: #fff;
+}
+
+.grape-schedule__block--yellow .grape-schedule__th--weeks {
+  background: #f5d547;
+  color: #1a1a1a;
+}
+
+.grape-schedule__block--pink .grape-schedule__th--weeks {
+  background: #e8a0c8;
+  color: #1a1a1a;
+}
+
+.grape-schedule__block--purple .grape-schedule__th--weeks {
+  background: #1a1a1a;
+  color: #ffffff;
+}
+
+.grape-schedule__th {
+  padding: 0.45rem 0.35rem;
+  font-weight: 700;
+  text-align: center;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.grape-schedule__th--label {
+  background: #b8c9d9;
+  color: #1a1a1a;
+  text-align: left;
+  padding-left: 0.65rem;
+}
+
+.grape-schedule__th--corner {
+  background: #b8c9d9;
+}
+
+.grape-schedule__th--num {
+  background: #dce8f2;
+  font-weight: 600;
+  min-width: 1.65rem;
+}
+
+.grape-schedule__variety,
+.grape-schedule__type {
+  padding: 0.4rem 0.55rem;
+  font-weight: 600;
+  background: #e8f0f6;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  white-space: nowrap;
+}
+
+.grape-schedule__type {
+  font-weight: 500;
+  color: #444;
+}
+
+.grape-schedule__cell {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 0.35rem;
+  min-width: 1.65rem;
+  height: 2rem;
+  background: #fff;
+}
+
+.grape-schedule__cell--on {
+  background: #faf8fb;
+}
+
+.grape-schedule__grape {
+  display: inline-block;
+  width: 1.1rem;
+  height: 1.1rem;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+}
+
+.grape-schedule__grape--green {
+  background: linear-gradient(135deg, #6db33f, #4a8f2a);
+  box-shadow: 0 1px 4px rgba(74, 143, 42, 0.4);
+}
+
+.grape-schedule__grape--red {
+  background: linear-gradient(135deg, #c94b6a, #9e2f4a);
+  box-shadow: 0 1px 4px rgba(158, 47, 74, 0.35);
+}
+
+.grape-schedule__grape--dark {
+  background: linear-gradient(135deg, #000000, #000000);
+  box-shadow: 0 1px 4px rgba(74, 30, 62, 0.4);
+}
